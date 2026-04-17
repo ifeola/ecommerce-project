@@ -1,12 +1,18 @@
+import { Link } from "react-router";
 import Button from "./Button";
 
-function Product({ image, name, description, price, isNewArrival = null, id }) {
+function Product({ img, name, description, price, isNewArrival = null, id }) {
 	return (
-		<div
+		<Link
+			to={`/collections/${id}`}
 			className="grid grid-rows-subgrid grid-cols-1 row-span-3 relative min-w-0 wrap-break-word rounded-md text-gray-100 text-left border border-[#27272a] bg-[#111111] max-w-96 overflow-hidden"
-			key={id}
-		>
-			<img className="object-cover aspect-square" src={image} alt={name} />
+			key={id}>
+			<img
+				className="object-cover aspect-square"
+				// src={`https://ik.imagekit.io/abayomi/ecommerce-wears/${image_url}.webp?updatedAt=1772291201794`}
+				src={img[0]}
+				alt={img[0]}
+			/>
 			{isNewArrival && (
 				<span className="px-2 py-1.5 absolute top-2 right-2 z-10 bg-gray-900 text-sm font-medium rounded-md">
 					New
@@ -27,7 +33,7 @@ function Product({ image, name, description, price, isNewArrival = null, id }) {
 					<span>Add to cart</span>
 				</Button>
 			</div>
-		</div>
+		</Link>
 	);
 }
 

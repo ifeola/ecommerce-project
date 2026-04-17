@@ -2,19 +2,27 @@
 @import "tailwindcss";
 
 :root {
-	font-family:
-		"Wix Madefor Text", system-ui, Avenir, Helvetica, Arial, sans-serif;
+	font-family: "Wix Madefor Text", system-ui, Avenir, Helvetica, Arial,
+		sans-serif;
 	line-height: 1.5;
 	font-weight: 400;
 
 	color-scheme: light dark;
 	color: rgba(255, 255, 255, 0.87);
 	background-color: #111113;
+	--color-hover-secondary: #ff8839;
 
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
+}
+
+@theme {
+	--color-primary: #fe7f2d;
+	--color-hover-primary: #ff8839;
+	--color-secondary: #233d4d;
+	--color-hover-secondary: #335c75;
 }
 
 .grid-mine {
